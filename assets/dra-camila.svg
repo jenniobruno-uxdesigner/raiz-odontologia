@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ilustração da Dra. Camila Ferreira, ortodontista">
+  <defs>
+    <clipPath id="cBlob">
+      <path d="M200 24c78 0 152 46 152 148 0 118-74 204-152 204S48 294 48 176C48 74 122 24 200 24Z"/>
+    </clipPath>
+  </defs>
+  <path d="M200 24c78 0 152 46 152 148 0 118-74 204-152 204S48 294 48 176C48 74 122 24 200 24Z" fill="#DCF3EC"/>
+  <g clip-path="url(#cBlob)">
+    <path d="M96 400c0-58 46-96 104-96s104 38 104 96Z" fill="#6FCBB3"/>
+    <path d="M200 304c22 0 42 6 58 16-14 22-34 34-58 34s-44-12-58-34c16-10 36-16 58-16Z" fill="#FBFEFD"/>
+    <rect x="182" y="250" width="36" height="60" rx="18" fill="#E8B48E"/>
+    <circle cx="200" cy="196" r="70" fill="#F2C6A0"/>
+    <!-- hair: shoulder-length -->
+    <path d="M124 210c-6-70 30-104 76-104s82 34 76 104c4 34 0 70-12 96-10-28-8-64-6-92-2-38-24-52-58-52s-56 14-58 52c2 28 4 64-6 92-12-26-16-62-12-96Z" fill="#7A4B22"/>
+    <path d="M138 158c14-24 110-24 124 0-8-30-38-48-62-48s-54 18-62 48Z" fill="#8A5628"/>
+    <circle cx="176" cy="198" r="6" fill="#4A342A"/>
+    <circle cx="224" cy="198" r="6" fill="#4A342A"/>
+    <circle cx="160" cy="214" r="10" fill="#F6A98C" opacity="0.5"/>
+    <circle cx="240" cy="214" r="10" fill="#F6A98C" opacity="0.5"/>
+    <path d="M182 224c8 10 28 10 36 0" fill="none" stroke="#7A4A38" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

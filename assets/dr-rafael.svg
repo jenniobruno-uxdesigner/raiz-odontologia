@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Ilustração do Dr. Rafael Nunes, clínico geral e implantodontista">
+  <defs>
+    <clipPath id="rBlob">
+      <path d="M200 24c78 0 152 46 152 148 0 118-74 204-152 204S48 294 48 176C48 74 122 24 200 24Z"/>
+    </clipPath>
+  </defs>
+  <path d="M200 24c78 0 152 46 152 148 0 118-74 204-152 204S48 294 48 176C48 74 122 24 200 24Z" fill="#DCF3EC"/>
+  <g clip-path="url(#rBlob)">
+    <path d="M96 400c0-58 46-96 104-96s104 38 104 96Z" fill="#0F3D3A"/>
+    <path d="M200 304c22 0 42 6 58 16-14 22-34 34-58 34s-44-12-58-34c16-10 36-16 58-16Z" fill="#FBFEFD"/>
+    <rect x="182" y="250" width="36" height="60" rx="18" fill="#B87A55"/>
+    <circle cx="200" cy="196" r="70" fill="#C98C64"/>
+    <!-- beard -->
+    <path d="M138 208c6 40 30 66 62 66s56-26 62-66c-14 20-38 30-62 30s-48-10-62-30Z" fill="#3A2B20"/>
+    <!-- hair -->
+    <path d="M132 190c0-46 32-80 68-80s68 34 68 80c0 6-2 12-4 18-6-34-30-44-64-44s-58 10-64 44c-2-6-4-12-4-18Z" fill="#3A2B20"/>
+    <circle cx="176" cy="192" r="6" fill="#2C221C"/>
+    <circle cx="224" cy="192" r="6" fill="#2C221C"/>
+    <path d="M184 216c8 8 24 8 32 0" fill="none" stroke="#7A4A32" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
