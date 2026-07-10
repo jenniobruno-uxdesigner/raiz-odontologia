@@ -372,6 +372,16 @@ img { max-width: 100%; display: block; }
   font-size: 0.85rem; color: rgba(255,255,255,0.55);
 }
 
+.demo-credit {
+  margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 0.5rem;
+  font-size: 0.8rem; color: rgba(255,255,255,0.45); text-align: center;
+}
+.demo-credit a { color: rgba(255,255,255,0.7); text-decoration: underline; text-underline-offset: 3px; transition: color 0.2s var(--ease); }
+.demo-credit a:hover { color: #6FCBB3; }
+.demo-credit__sep { opacity: 0.5; }
+@media (max-width: 600px) { .demo-credit__sep { display: none; } }
+
 /* ============================================================
    REVEAL + KEYFRAMES
    ============================================================ */
